@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <h2>Welcome to the Student Portal</h2>
+    <a href="{{ url_for('register') }}"><button>Register</button></a>
+    <a href="{{ url_for('login') }}"><button>Login</button></a>
+</div>
+</body>
+</html>
